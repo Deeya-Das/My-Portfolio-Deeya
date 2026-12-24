@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin</title>
+<link rel="stylesheet" href="/src/css/global.css">
+<script src="/theme-init.js"></script>
+</head>
+<body>
+<div id="login-screen" class="login-screen">
+  <button id="login-theme" class="icon-btn login-theme" type="button"></button>
+  <form id="login" class="login-card" novalidate>
+    <div class="login-logo" aria-hidden="true"><svg viewBox="-20 -20 40 40" width="40" height="40"><g fill="currentColor"><path id="lp" d="M0 0C-7.5-3-9-12.5-4.6-14.2C-2.6-15-1.2-14.2 0-12.8C1.2-14.2 2.6-15 4.6-14.2C9-12.5 7.5-3 0 0z"/><use href="#lp" transform="rotate(72)"/><use href="#lp" transform="rotate(144)"/><use href="#lp" transform="rotate(216)"/><use href="#lp" transform="rotate(288)"/></g><circle r="2.4" fill="#8e1f48"/></svg></div>
+    <h1>Welcome back</h1>
+    <p class="login-sub">Sign in to manage your portfolio</p>
+    <div><label for="em">Email</label><input id="em" type="email" autocomplete="username" placeholder="you@example.com" required></div>
+    <div><label for="pw">Password</label><div class="pw-wrap"><input id="pw" type="password" autocomplete="current-password" required><button type="button" id="pw-toggle" class="pw-toggle" aria-label="Show password">Show</button></div></div>
+    <button class="btn login-btn" id="login-btn" type="submit">Sign in</button>
+    <p class="status" id="lmsg" role="alert"></p>
+    <a class="login-back" href="/">&larr; Back to site</a>
+  </form>
+</div>
+<div class="adm" id="app" hidden>
+  <aside id="nav"></aside>
+  <main><p class="status" id="msg" role="status"></p><div id="view"></div></main>
+</div>
+<script type="module" src="/src/js/admin/main.js"></script>
+</body>
+</html>

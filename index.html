@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio</title>
+<meta name="description" content="Developer portfolio.">
+<meta property="og:title" content="Portfolio"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B8%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/css/global.css">
+<script src="/theme-init.js"></script>
+</head>
+<body>
+<div id="petals" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <strong>🌸 <span id="brand">Portfolio</span></strong>
+  <nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+  <div class="hdr-actions"><button id="theme" class="icon-btn" type="button"></button><button id="menu" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div><h1 id="h-name"><span class="skel" style="display:block;height:50px"></span></h1><p class="tag" id="h-tag"></p><p id="h-intro" class="muted"></p>
+    <div class="row"><a class="btn" href="#projects">View Projects</a><a class="btn ghost" href="#contact">Contact Me</a><a class="btn ghost" id="h-resume" hidden download>Download Resume</a></div>
+    <div class="row" id="h-social"></div></div>
+  <div class="photo-wrap"><img class="photo" id="h-photo" alt="Profile photo" hidden width="320" height="320"></div>
+</div></section>
+<section id="about" hidden><div class="wrap"><h2>About Me</h2><div id="about-body"></div></div></section>
+<section id="skills" hidden><div class="wrap"><h2>Skills</h2><div id="skills-body"></div></div></section>
+<section id="projects" hidden><div class="wrap"><h2>Projects</h2><div class="chips" id="p-filter"></div><div class="grid" id="p-grid"></div></div></section>
+<section id="education" hidden><div class="wrap"><h2>Education</h2><div id="education-body"></div></div></section>
+<section id="experience" hidden><div class="wrap"><h2>Experience &amp; Internships</h2><div id="experience-body"></div></div></section>
+<section id="achievements" hidden><div class="wrap"><h2>Achievements &amp; Certifications</h2><div class="grid" id="achievements-body"></div></div></section>
+<section id="contact"><div class="wrap"><h2>Contact</h2>
+  <div class="letter">
+    <div class="letter-inner">
+      <div class="letter-head"><svg class="letter-icon" viewBox="0 0 24 24" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" fill="none"/></svg><h3 class="letter-title">A little note for me</h3></div>
+      <p class="letter-quote">“Have a question, an opportunity, or an idea you’d like to discuss? Feel free to leave me a message. I’d be happy to connect!”</p>
+      <form class="contact" id="cform" novalidate>
+        <div><label for="c-name">Name</label><input id="c-name" maxlength="100" required autocomplete="name"></div>
+        <div><label for="c-email">Email</label><input id="c-email" type="email" maxlength="200" required autocomplete="email"></div>
+        <div><label for="c-subject">Subject</label><input id="c-subject" maxlength="150"></div>
+        <div><label for="c-msg">Message</label><textarea id="c-msg" rows="5" maxlength="3000" required></textarea></div>
+        <input class="hp" id="c-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" id="c-send" type="submit">Send Me <span aria-hidden="true">😊</span></button>
+        <p class="status" id="c-status" role="status"></p>
+      </form>
+    </div>
+  </div></div></section>
+</main>
+<footer><div class="wrap"><div class="row" id="f-social" style="justify-content:center"></div><p class="muted">&copy; <span id="yr"></span> <span id="f-name"></span></p></div></footer>
+<button id="totop" class="icon-btn" type="button" aria-label="Back to top">↑</button>
+
+<script type="module" src="/src/js/public/main.js"></script>
+</body>
+</html>
